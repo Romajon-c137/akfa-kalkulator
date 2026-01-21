@@ -1,0 +1,14 @@
+<svg width="90" height="120" viewBox="0 0 90 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer frame -->
+  <rect x="1" y="1" width="88" height="118" fill="#1e2939" stroke="#000" stroke-width="2"/>
+  
+  <!-- Inner white panel -->
+  <rect x="8" y="8" width="74" height="104" fill="white" stroke="#d1d5db" stroke-width="2"/>
+  
+  <!-- Diagonal decorative lines -->
+  <line x1="12" y1="16" x2="78" y2="104" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="78" y1="16" x2="12" y2="104" stroke="#d1d5db" stroke-width="1.5"/>
+  
+  <!-- Handle -->
+  <rect x="76" y="55" width="3" height="10" rx="1.5" fill="#9ca3af"/>
+</svg>

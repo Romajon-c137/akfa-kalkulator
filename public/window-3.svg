@@ -1,0 +1,22 @@
+<svg width="272" height="120" viewBox="0 0 272 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer frame -->
+  <rect x="1" y="1" width="270" height="118" fill="#1e2939" stroke="#000" stroke-width="2"/>
+  
+  <!-- Left panel -->
+  <rect x="8" y="8" width="82" height="104" fill="white" stroke="#d1d5db" stroke-width="2"/>
+  <line x1="12" y1="16" x2="86" y2="104" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="86" y1="16" x2="12" y2="104" stroke="#d1d5db" stroke-width="1.5"/>
+  <rect x="84" y="55" width="3" height="10" rx="1.5" fill="#9ca3af"/>
+
+  <!-- Middle panel (fixed - no diagonals for contrast, or opening?) Let's make it opening as per user request for "beautiful" -->
+  <rect x="95" y="8" width="82" height="104" fill="white" stroke="#d1d5db" stroke-width="2"/>
+  <line x1="99" y1="16" x2="173" y2="104" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="173" y1="16" x2="99" y2="104" stroke="#d1d5db" stroke-width="1.5"/>
+  <!-- No handle on middle usually if it's passive, but let's add one to look uniform -->
+  
+  <!-- Right panel -->
+  <rect x="182" y="8" width="82" height="104" fill="white" stroke="#d1d5db" stroke-width="2"/>
+  <line x1="186" y1="16" x2="260" y2="104" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="260" y1="16" x2="186" y2="104" stroke="#d1d5db" stroke-width="1.5"/>
+  <rect x="185" y="55" width="3" height="10" rx="1.5" fill="#9ca3af"/>
+</svg>

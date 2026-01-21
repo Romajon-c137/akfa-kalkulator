@@ -1,0 +1,16 @@
+<svg width="182" height="120" viewBox="0 0 182 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer frame -->
+  <rect x="1" y="1" width="180" height="118" fill="#1e2939" stroke="#000" stroke-width="2"/>
+  
+  <!-- Left panel -->
+  <rect x="8" y="8" width="81" height="104" fill="white" stroke="#d1d5db" stroke-width="2"/>
+  <line x1="12" y1="16" x2="85" y2="104" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="85" y1="16" x2="12" y2="104" stroke="#d1d5db" stroke-width="1.5"/>
+  <rect x="83" y="55" width="3" height="10" rx="1.5" fill="#9ca3af"/>
+
+  <!-- Right panel -->
+  <rect x="93" y="8" width="81" height="104" fill="white" stroke="#d1d5db" stroke-width="2"/>
+  <line x1="97" y1="16" x2="170" y2="104" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="170" y1="16" x2="97" y2="104" stroke="#d1d5db" stroke-width="1.5"/>
+  <rect x="96" y="55" width="3" height="10" rx="1.5" fill="#9ca3af"/>
+</svg>

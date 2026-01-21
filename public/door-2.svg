@@ -1,0 +1,16 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer frame -->
+  <rect x="1" y="1" width="118" height="118" fill="#1e2939" stroke="#000" stroke-width="2"/>
+  
+  <!-- Left narrow panel (fixed) -->
+  <rect x="8" y="8" width="34" height="104" fill="white" stroke="#d1d5db" stroke-width="2"/>
+  
+  <!-- Right wide panel (opening, with diagonal) -->
+  <rect x="48" y="8" width="64" height="104" fill="white" stroke="#d1d5db" stroke-width="2"/>
+  <!-- Diagonal decorative lines on right panel -->
+  <line x1="54" y1="16" x2="104" y2="104" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="104" y1="16" x2="54" y2="104" stroke="#d1d5db" stroke-width="1.5"/>
+  
+  <!-- Handle on right panel -->
+  <rect x="106" y="55" width="3" height="10" rx="1.5" fill="#9ca3af"/>
+</svg>
